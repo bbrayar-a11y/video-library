@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A video library — nothing is free, everything is cheap, everyone is equally respected</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+         color: #222; line-height: 1.55; background: #f7f7f5; margin: 0; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 1.25em; }
+  header { background: #fff; border-bottom: 1px solid #e5e5e5; }
+  header .wrap { display: flex; justify-content: space-between; align-items: center; padding: .75em 1.25em; }
+  .brand { font-weight: 600; color: #1a5c38; }
+  nav a { color: #444; text-decoration: none; margin-left: 1.2em; font-size: .95em; }
+  nav a:hover { color: #000; text-decoration: underline; }
+  h1 { color: #1a5c38; font-weight: 600; font-size: 2em; margin: 1.4em 0 .4em; }
+  h2 { color: #1a5c38; font-weight: 600; margin-top: 1.6em; }
+  h3 { color: #1a5c38; font-weight: 600; margin-bottom: .3em; }
+  .lede { font-size: 1.15em; color: #333; }
+  .card { background: #fff; border: 1px solid #e5e5e5; border-radius: 6px; padding: 1.25em; margin-bottom: 1.25em; }
+  .muted { color: #777; font-size: .9em; }
+  .price { font-size: 1.1em; }
+  .price strong { color: #1a5c38; }
+  .shots { display: grid; gap: 1.25em; }
+  .shot img { width: 100%; border: 1px solid #e5e5e5; border-radius: 6px; display: block; }
+  .shot figcaption { margin-top: .4em; }
+  .shot .what { font-weight: 600; }
+  .btn { display: inline-block; background: #1a5c38; color: #fff; border: none;
+         border-radius: 4px; padding: .6em 1.1em; font-size: .95em; cursor: pointer;
+         text-decoration: none; }
+  .btn:hover { background: #154a2d; }
+  .btn-secondary { background: #fff; color: #1a5c38; border: 1px solid #1a5c38; }
+  .btn-secondary:hover { background: #eef5f1; }
+  ol.faq li { margin-bottom: .9em; }
+  ol.faq li strong { color: #1a5c38; }
+  footer { border-top: 1px solid #e5e5e5; margin-top: 2.5em; padding: 1.25em 0 2.5em; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <span class="brand">The video library</span>
+    <nav>
+      <a href="#how">How it works</a>
+      <a href="#screens">The screens</a>
+      <a href="#faq">Questions</a>
+      <a href="#join">Join the group</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <h1>A video library.</h1>
+  <p class="lede">
+    <strong>Nothing is free; everything is cheap; everyone is equally respected.</strong>
+  </p>
+
+  <p>
+    Creators pay ₹1 per GB per day for shelf space. Viewers pay ₹1 per hour for
+    the time they watch. The creator keeps 60% of every rupee a viewer spends
+    watching their work. No advertising, no algorithm, no data collected beyond billing.
+  </p>
+
+  <p>
+    The library helps you find what you are looking for. It does not tell you what
+    to read. It hosts; it does not rank, recommend, profile, or sell attention.
+  </p>
+
+  <h2 id="how">How it works</h2>
+
+  <div class="card">
+    <h3>For a creator</h3>
+    <p>
+      You upload a video. You pay for the shelf it sits on: <strong>₹1 per GB per day</strong>
+      — a 30-minute video at ~300 MB is about ₹9 a month. You earn from the watching:
+      every minute someone watches, you are paid. <strong>The first minute watched pays you.</strong>
+    </p>
+    <p class="muted">
+      No subscriber count to reach. No algorithm to please. No exclusivity —
+      your work stays wherever else you publish it.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>For a viewer</h3>
+    <p>
+      You pay for the time you watch: <strong>₹1 per hour, prepaid</strong>.
+      No subscription to reach the catalogue. No advertisement to interrupt the video.
+      No data collected beyond what billing requires — the ledger records money, not people.
+    </p>
+    <p class="muted">
+      A viewer finds what they are looking for, watches it, and leaves.
+    </p>
+  </div>
+
+  <h2 id="screens">The screens</h2>
+  <p class="muted">Five screens, the whole model.</p>
+
+  <div class="shots">
+
+    <figure class="shot card">
+      <img src="images/browse.png" alt="The library catalogue — the list of live videos">
+      <figcaption>
+        <span class="what">The library.</span>
+        Every live video, chronological, searchable. No ranking, no recommendation.
+        You find what you look for.
+      </figcaption>
+    </figure>
+
+    <figure class="shot card">
+      <img src="images/watch.png" alt="A video's watch page with the player and the price per hour">
+      <figcaption>
+        <span class="what">Watching.</span>
+        ₹1 an hour, the creator keeps 60%, the first minute watched pays.
+        No ads, no subscriber gate.
+      </figcaption>
+    </figure>
+
+    <figure class="shot card">
+      <img src="images/wallet-ledger.png" alt="The wallet ledger — where the money came from">
+      <figcaption>
+        <span class="what">Where your money came from.</span>
+        The creator sees who paid, at what level, and that the money is real —
+        “₹1.60 — Top-up share (L1) — Account #18”. This is the heart of it.
+      </figcaption>
+    </figure>
+
+    <figure class="shot card">
+      <img src="images/network.png" alt="The network tree — the downline">
+      <figcaption>
+        <span class="what">The network.</span>
+        Your invitation link is the growth — the downline, capped at the four
+        paying levels.
+      </figcaption>
+    </figure>
+
+    <figure class="shot card">
+      <img src="images/topup.png" alt="The top-up form with the runway labels">
+      <figcaption>
+        <span class="what">The shelf rent, made visible.</span>
+        The top-up shows what each amount buys: “+3 more days”. The price is
+        visible before you commit.
+      </figcaption>
+    </figure>
+
+  </div>
+
+  <h2 id="faq">Questions</h2>
+  <ol class="faq">
+    <li>
+      <strong>How do I get paid?</strong>
+      Earnings land in your wallet. Withdrawals start at ₹10 — the first
+      withdrawals are approved by hand, so allow a day.
+    </li>
+    <li>
+      <strong>What does it cost me?</strong>
+      Storage: ₹1 per GB per day. A 30-minute video at ~300 MB is about ₹9 a month.
+      Nothing else — you are paid for the watching.
+    </li>
+    <li>
+      <strong>Do I have to leave YouTube?</strong>
+      No. A second shelf, no exclusivity. Your work stays wherever else you publish it.
+    </li>
+    <li>
+      <strong>How do I know viewers will come?</strong>
+      You don’t, yet. The library is small and new. What is promised is that if they
+      watch, you are paid from the first minute — and the price is low enough that a
+      few viewers cover the rent.
+    </li>
+    <li>
+      <strong>What is the catch?</strong>
+      No ads, no algorithm, no data collection beyond billing. The catch is: it is new,
+      and the audience is yours to bring.
+    </li>
+    <li>
+      <strong>What happens if nobody watches?</strong>
+      You pay the storage rent — ₹1/GB/day — and nothing else. If nobody watches,
+      that is all you lose.
+    </li>
+  </ol>
+
+  <h2 id="join">Join the group</h2>
+  <div class="card">
+    <p>
+      The library is not public yet. The way in is the group:
+    </p>
+    <p>
+      <a class="btn" href="[WHATSAPP_GROUP_LINK]">Join the WhatsApp group</a>
+      &nbsp;or&nbsp;
+      <a class="btn btn-secondary" href="mailto:[YOUR_EMAIL]">Email me</a>
+    </p>
+    <p class="muted">
+      Questions? Type them in the group any time. Every week there is a live
+      town-hall on Google Meet — open to all — where the platform is shown and
+      questions are answered. The platform is not public yet; the town-hall is
+      where it is shown working.
+    </p>
+  </div>
+
+</div>
+
+<footer>
+  <div class="wrap muted">
+    A video library — nothing is free, everything is cheap, everyone is equally respected.
+  </div>
+</footer>
+
+</body>
+</html>
