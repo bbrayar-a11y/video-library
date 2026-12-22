@@ -11,7 +11,9 @@
     .container { max-width: 780px; margin: 0 auto; }
     header, section { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 28px 24px; margin-bottom: 20px; }
     header, .center { text-align: center; }
-    .badge { display: inline-block; background: #dbeafe; color: var(--primary); font-weight: 700; font-size: 0.8rem; padding: 4px 12px; border-radius: 999px; margin-bottom: 12px; text-transform: uppercase; }
+    .badge { display: inline-block; background: #dbeafe; color: var(--primary); font-weight: 700; font-size: 0.8rem; padding: 4px 12px; border-radius: 999px; margin-bottom: 8px; text-transform: uppercase; }
+    .badge-soft { background: #f1f5f9; color: var(--muted); font-weight: 600; }
+    .badge-row { margin-bottom: 12px; }
     h1 { font-size: 1.9rem; line-height: 1.25; margin-bottom: 12px; }
     h2 { font-size: 1.35rem; margin-bottom: 12px; }
     p { margin-bottom: 12px; color: var(--muted); }
@@ -41,7 +43,12 @@
 <body>
   <div class="container">
     <header>
-      <div class="badge">Nothing Is Free &bull; Everything Is Cheap</div>
+      <div class="badge-row">
+        <span class="badge">Pre-launch &bull; Founding Circle</span>
+      </div>
+      <div class="badge-row">
+        <span class="badge badge-soft">Nothing Is Free &bull; Everything Is Cheap</span>
+      </div>
       <h1>Bridging India’s AI-Era Skill Gap</h1>
       <p>An ad-free online video library where students learn practical skills for <strong>₹1 per hour</strong>, and Indian creators earn fair, predictable income directly from watch time.</p>
       <div class="cta-group">
@@ -49,6 +56,11 @@
         <a href="https://meet.google.com/wmm-abbb-kyn" class="btn btn-meet" target="_blank" rel="noopener">Saturday Google Meet (Live Q&amp;A)</a>
       </div>
       <p class="note">Live 30-minute walkthrough &amp; Q&amp;A every <strong>Saturday at 7:00 PM IST</strong></p>
+      <p class="note">
+        <strong>Pre-launch.</strong> The library is built and working; it is not open to the public yet.
+        This page, the WhatsApp group and the weekly Google Meet are the founding-circle
+        marketing and design-refinement work before launch.
+      </p>
     </header>
 
     <section>
@@ -173,7 +185,11 @@
       </div>
     </section>
 
-    <footer>Built for Indian Creators &amp; Learners &bull; Questions? Ask in our WhatsApp Group.</footer>
+    <footer>
+      Pre-launch &bull; Founding Circle &bull; Built for Indian Creators &amp; Learners.<br>
+      This page, the WhatsApp group and the Saturday Google Meet are marketing and design-refinement
+      work before public launch. Questions? Ask in our WhatsApp Group.
+    </footer>
   </div>
 </body>
 </html>
